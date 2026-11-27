@@ -1,5 +1,5 @@
 ## Hi there 👋
-I'm Sebastian, I work for Unity North Atlanta as their A/V Technician Lead in Marietta GA   
+I'm Sebastian, I work for Unity North Atlanta as their A/V Technician Lead in Marietta GA.   
 
 I look for ways to improve our teams work flow and minimize pain points in production. 
 
