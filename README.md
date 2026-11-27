@@ -20,6 +20,6 @@ Anime (˶>⩊<˶),
 Gym 🏋🏽🔥💪🏽🎧,
 learning 🧐,
 Video games/emulation 🎮🕹️👾,
-...and photography. 🀢🀣🀦🀤  
+and photography. 🀢🀣🀦🀤  
 
 -->
